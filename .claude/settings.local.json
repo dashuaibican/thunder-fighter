@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:v26-default.365yg.com)",
+      "WebSearch",
+      "WebFetch(domain:opengameart.org)",
+      "WebFetch(domain:raymond-schlitter.squarespace.com)",
+      "WebFetch(domain:v.douyin.com)",
+      "WebFetch(domain:www.pxb7.com)",
+      "WebFetch(domain:www.wandoujia.com)",
+      "PowerShell(\\(Get-Content \"D:\\\\code\\\\LeiTingZhanJi\\\\index.html\" -Encoding utf8 | Select-String -Pattern \"scout:\\\\[\" -SimpleMatch\\).LineNumber)",
+      "PowerShell(Get-Content *)",
+      "PowerShell($lines = Get-Content \"D:\\\\code\\\\LeiTingZhanJi\\\\index.html\" -Encoding utf8; for\\($i=0;$i -lt $lines.Count;$i++\\){if\\($lines[$i] -match \"Scout - small\"\\){Write-Host \"Line $i : $\\($lines[$i]\\)\"}})",
+      "PowerShell($lines = Get-Content \"D:\\\\code\\\\LeiTingZhanJi\\\\index.html\" -Encoding utf8; for\\($i=184;$i -lt 215;$i++\\){Write-Host \"$i : $\\($lines[$i]\\)\"})",
+      "PowerShell(Out-File *)",
+      "PowerShell($url = \"https://ts1.tc.mm.bing.net/th/id/R-C.4a0d6b682e5c8cf93d4559b62c188c67?rik=HQGzTuZickX%2fUQ&riu=http%3a%2f%2fa252.phobos.apple.com%2fus%2fr30%2fPurple2%2fv4%2fb7%2f4e%2fa0%2fb74ea079-1ab4-4617-1e60-dde486933962%2fmzl.ohgprclh.png&ehk=ILopvrAvSHmeVSugGq2jGIz1YSQ7t3ByBENNkjn2zbY%3d&risl=&pid=ImgRaw&r=0\"; Invoke-WebRequest -Uri $url -OutFile \"D:\\\\code\\\\LeiTingZhanJi\\\\_ref.png\" -UseBasicParsing; Write-Host \"Downloaded: $?\")",
+      "PowerShell($img = [System.Drawing.Image]::FromFile\\(\"D:\\\\code\\\\LeiTingZhanJi\\\\_ref.png\"\\); Write-Host \"Size: $\\($img.Width\\)x$\\($img.Height\\)\"; Write-Host \"Format: $\\($img.RawFormat\\)\"; $img.Dispose\\(\\))",
+      "PowerShell(Add-Type -AssemblyName System.Drawing; $img = [System.Drawing.Image]::FromFile\\(\"D:\\\\code\\\\LeiTingZhanJi\\\\_ref.png\"\\); Write-Host \"Size: $\\($img.Width\\)x$\\($img.Height\\)\"; Write-Host \"Format: $\\($img.RawFormat\\)\"; $img.Dispose\\(\\))",
+      "PowerShell(Add-Type -AssemblyName System.Drawing; $img = [System.Drawing.Image]::FromFile\\(\"D:\\\\code\\\\LeiTingZhanJi\\\\.idea\\\\录屏快捷键.png\"\\); Write-Host \"Size: $\\($img.Width\\)x$\\($img.Height\\)\"; $img.Dispose\\(\\))",
+      "PowerShell($lines = Get-Content \"D:\\\\code\\\\LeiTingZhanJi\\\\index.html\" -Encoding utf8; for\\($i=109;$i -lt 180;$i++\\){Write-Host \"$i : $\\($lines[$i]\\)\"})",
+      "PowerShell($lines = Get-Content \"D:\\\\code\\\\LeiTingZhanJi\\\\index.html\" -Encoding utf8; for\\($i=35;$i -lt 55;$i++\\){Write-Host \"$i : $\\($lines[$i]\\)\"})",
+      "PowerShell($lines = Get-Content \"D:\\\\code\\\\LeiTingZhanJi\\\\index.html\" -Encoding utf8; for\\($i=42;$i -lt 62;$i++\\){Write-Host \"$i : $\\($lines[$i]\\)\"})",
+      "PowerShell(Start-Process \"index.html\")",
+      "PowerShell(Start-Process \"D:\\\\code\\\\LeiTingZhanJi\\\\雷霆版雷霆战机.html\")",
+      "PowerShell(Get-ChildItem -Path \"D:\\\\code\\\\LeiTingZhanJi\" -Recurse -File | Where-Object { $_.Extension -match '\\\\.\\(png|jpg|jpeg|gif|bmp|zip|webp\\)$' -or $_.DirectoryName -notmatch '\\\\.idea|\\\\.claude' } | Select-Object FullName, Length | Format-Table -AutoSize)",
+      "PowerShell(Test-Path *)",
+      "PowerShell(Add-Type -AssemblyName System.Drawing; $items = @\\( @\\(\"6.png\",\"D:\\\\code\\\\LeiTingZhanJi\\\\6.png\"\\), @\\(\"6B.png\",\"D:\\\\code\\\\LeiTingZhanJi\\\\6B.png\"\\), @\\(\"10.png\",\"D:\\\\code\\\\LeiTingZhanJi\\\\10.png\"\\), @\\(\"13.png\",\"D:\\\\code\\\\LeiTingZhanJi\\\\13.png\"\\) \\); foreach \\($pair in $items\\) { $img = [System.Drawing.Image]::FromFile\\($pair[1]\\); Write-Output \\(\"$\\($pair[0]\\): $\\($img.Width\\)x$\\($img.Height\\), aspect=$\\([Math]::Round\\($img.Width/$img.Height,3\\)\\)\"\\); $img.Dispose\\(\\) })"
+    ]
+  }
+}
